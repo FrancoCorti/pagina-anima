@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo completo - Verona</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar container">
+            <a class="logo" href="index.html#inicio" aria-label="Ir al inicio">
+                <img src="assets/veronalogo.jpg" alt="Verona Logo">
+            </a>
+            <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html#inicio">Inicio</a></li>
+                <li><a href="index.html#catalogo">Destacados</a></li>
+                <li><a href="catalogo.html">Catálogo completo</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="catalog-hero section-light">
+            <div class="container">
+                <h1>Catálogo completo</h1>
+                <p>Explorá todas nuestras carteras y filtrá según tu presupuesto y estilo.</p>
+            </div>
+        </section>
+
+        <section class="section container catalog-section">
+            <div class="catalog-toolbar">
+                <div class="filter-group filter-search">
+                    <label for="filterSearch">Buscar</label>
+                    <input id="filterSearch" type="text" placeholder="Ej: bandolera negra">
+                </div>
+
+                <div class="filter-group">
+                    <label for="filterCategory">Categoría</label>
+                    <select id="filterCategory">
+                        <option value="">Todas</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="filterMinPrice">Precio mínimo</label>
+                    <input id="filterMinPrice" type="number" min="0" step="100">
+                </div>
+
+                <div class="filter-group">
+                    <label for="filterMaxPrice">Precio máximo</label>
+                    <input id="filterMaxPrice" type="number" min="0" step="100">
+                </div>
+
+                <div class="filter-group">
+                    <label for="filterSort">Ordenar por</label>
+                    <select id="filterSort">
+                        <option value="relevance">Relevancia</option>
+                        <option value="price-asc">Precio: menor a mayor</option>
+                        <option value="price-desc">Precio: mayor a menor</option>
+                        <option value="name-asc">Nombre: A-Z</option>
+                    </select>
+                </div>
+
+                <div class="filter-actions">
+                    <button type="button" id="clearFilters" class="btn-secondary">Limpiar filtros</button>
+                </div>
+            </div>
+
+            <p class="catalog-result-count" id="resultsCount">Cargando productos...</p>
+            <div class="product-grid" id="catalogProductGrid"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>© <span id="currentYear"></span> Verona. Todos los derechos reservados.</p>
+            <a class="instagram-link" href="https://www.instagram.com/somos.verona.ba/" target="_blank" rel="noopener" aria-label="Ir al Instagram de Verona">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 1.8A3.7 3.7 0 0 0 3.8 7.5v9a3.7 3.7 0 0 0 3.7 3.7h9a3.7 3.7 0 0 0 3.7-3.7v-9a3.7 3.7 0 0 0-3.7-3.7h-9Zm9.4 1.5a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1ZM12 7a5 5 0 1 1-5 5 5 5 0 0 1 5-5Zm0 1.8A3.2 3.2 0 1 0 15.2 12 3.2 3.2 0 0 0 12 8.8Z"></path>
+                </svg>
+                <span class="ig-label-desktop">Seguinos en Instagram</span>
+                <span class="ig-label-mobile">Seguinos</span>
+            </a>
+        </div>
+    </footer>
+
+    <script src="js/catalog-service.js"></script>
+    <script src="js/catalogo.js"></script>
+
+</body>
+</html>

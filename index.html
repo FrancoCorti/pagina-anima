@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verona - Carteras & Accesorios</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar container">
+            <a class="logo" href="#inicio" aria-label="Ir al inicio">
+                <img src="assets/veronalogo.jpg" alt="Verona Logo">
+            </a>
+            <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#catalogo">Destacados</a></li>
+                <li><a href="catalogo.html">Catálogo completo</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <p class="hero-kicker">Nueva temporada 2026</p>
+            <h1>Carteras que elevan tu estilo todos los días</h1>
+            <p>Modelos urbanos, clásicos y premium para acompañarte en cada momento.</p>
+            <div class="hero-actions">
+                <a href="catalogo.html" class="btn-primary">Ver Catálogo completo</a>
+                <a href="#contacto" class="btn-secondary">Consultar ahora</a>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <section id="catalogo" class="section container">
+            <div class="section-header">
+                <h2>Catálogo destacado</h2>
+                <p>Elegí tu favorita y te respondemos por WhatsApp en minutos.</p>
+            </div>
+
+            <div class="product-grid" id="productGrid"></div>
+            <div class="catalog-more-action">
+                <a href="catalogo.html" class="btn-primary">Ver catálogo completo</a>
+            </div>
+        </section>
+
+        <section id="beneficios" class="section section-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2>¿Por qué elegir Verona?</h2>
+                </div>
+                <div class="benefits-grid">
+                    <article class="benefit-card">
+                        <div class="benefit-icon" aria-hidden="true">🚚</div>
+                        <h3>Envíos a todo el país</h3>
+                        <p>Despachamos en 24/48 hs hábiles con seguimiento de tu compra.</p>
+                    </article>
+                    <article class="benefit-card">
+                        <div class="benefit-icon" aria-hidden="true">💳</div>
+                        <h3>Pagá en cuotas</h3>
+                        <p>Aceptamos transferencia, débito, crédito y opciones de pago en cuotas.</p>
+                    </article>
+                    <article class="benefit-card">
+                        <div class="benefit-icon" aria-hidden="true">✅</div>
+                        <h3>Calidad garantizada</h3>
+                        <p>Seleccionamos productos duraderos y hacemos control de calidad en cada pieza.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container" id="opiniones">
+            <div class="section-header">
+                <h2>Lo que dicen nuestras clientas</h2>
+            </div>
+            <div class="testimonials-grid">
+                <blockquote class="testimonial-card">
+                    <p>“La cartera llegó hermosa, mejor de lo que esperaba y súper rápido.”</p>
+                    <cite>— Camila R.</cite>
+                </blockquote>
+                <blockquote class="testimonial-card">
+                    <p>“Excelente atención por WhatsApp. Me ayudaron a elegir el modelo ideal.”</p>
+                    <cite>— Sofía M.</cite>
+                </blockquote>
+                <blockquote class="testimonial-card">
+                    <p>“Muy buena calidad y terminaciones. Seguro vuelvo a comprar.”</p>
+                    <cite>— Valentina P.</cite>
+                </blockquote>
+            </div>
+        </section>
+
+        <section id="contacto" class="section section-cta">
+            <div class="container cta-box">
+                <div class="cta-panel">
+                    <p class="cta-kicker">Atención personalizada</p>
+                    <h2>¿Lista para elegir tu próxima cartera?</h2>
+                    <p>Escribinos y te asesoramos con stock, colores y medios de pago para encontrar el modelo ideal para vos.</p>
+                    <div class="cta-points" aria-label="Beneficios de contacto">
+                        <span>Respuesta rápida</span>
+                        <span>Asesoramiento en usos</span>
+                        <span>Ayuda para elegir </span>
+                    </div>
+                    <a class="btn-primary" href="https://wa.me/5491134923703?text=Hola%20Verona%2C%20quiero%20recibir%20asesoramiento%20sobre%20sus%20carteras" target="_blank" rel="noopener">Hablar por WhatsApp</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>© <span id="currentYear"></span> Verona. Todos los derechos reservados.</p>
+            <a class="instagram-link" href="https://www.instagram.com/somos.verona.ba/" target="_blank" rel="noopener" aria-label="Ir al Instagram de Verona">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 1.8A3.7 3.7 0 0 0 3.8 7.5v9a3.7 3.7 0 0 0 3.7 3.7h9a3.7 3.7 0 0 0 3.7-3.7v-9a3.7 3.7 0 0 0-3.7-3.7h-9Zm9.4 1.5a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1ZM12 7a5 5 0 1 1-5 5 5 5 0 0 1 5-5Zm0 1.8A3.2 3.2 0 1 0 15.2 12 3.2 3.2 0 0 0 12 8.8Z"></path>
+                </svg>
+                <span class="ig-label-desktop">Seguinos en Instagram</span>
+                <span class="ig-label-mobile">Seguinos</span>
+            </a>
+        </div>
+    </footer>
+
+    <script src="js/catalog-service.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
