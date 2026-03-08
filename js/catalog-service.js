@@ -189,7 +189,7 @@ function formatPrice(price) {
 }
 
 function createWhatsappLink(productName) {
-	const text = encodeURIComponent(`Hola Verona, quiero consultar por la Cartera ${productName}`);
+	const text = encodeURIComponent(`Hola Pia Carosi, quiero consultar por el vestido ${productName}`);
 	return `https://wa.me/${WHATSAPP_NUMBER}?text=${text}`;
 }
 

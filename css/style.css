@@ -5,8 +5,8 @@
 }
 
 :root {
-    --rosa-verona: #ff40c6;
-    --rosa-profundo: #d91da0;
+    --rosa-verona: #ae976c;
+    --rosa-profundo: #ae976c;
     --blanco: #ffffff;
     --gris-suave: #f7f7fb;
     --gris-medio: #e9e9f2;
@@ -38,7 +38,7 @@ a {
     position: sticky;
     top: 0;
     z-index: 100;
-    background-color: rgba(255, 255, 255, 0.95);
+    background-color: rgb(255, 255, 255);
     backdrop-filter: blur(6px);
     border-bottom: 1px solid var(--gris-medio);
 }
@@ -100,7 +100,9 @@ a {
 .hero-content {
     position: relative;
     z-index: 1;
-    max-width: 760px;
+    max-width: 540px;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
     text-align: center;
 }
 
@@ -170,7 +172,7 @@ a {
 }
 
 .section-light {
-    background: var(--gris-suave);
+    background: linear-gradient(135deg, #ae976c 0%, #e5c7a0 100%);
 }
 
 .section-header {
@@ -188,6 +190,7 @@ a {
 
 .catalog-hero {
     padding: 3rem 0;
+    background: linear-gradient(135deg, #f7f3eb 0%, #e5c7a0 60%, #d6c09a 100%);
 }
 
 .catalog-hero h1 {
@@ -415,10 +418,7 @@ a {
 #beneficios {
     position: relative;
     overflow: hidden;
-    background:
-        radial-gradient(circle at 15% 20%, rgba(255, 64, 198, 0.14), transparent 40%),
-        radial-gradient(circle at 85% 15%, rgba(217, 29, 160, 0.12), transparent 42%),
-        linear-gradient(180deg, #fff9fe 0%, #f9f6ff 100%);
+    background: linear-gradient(135deg, #f7f3eb 0%, #e5c7a0 60%, #d6c09a 100%);
 }
 
 #beneficios .section-header {
@@ -465,8 +465,8 @@ a {
     display: inline-grid;
     place-items: center;
     font-size: 1.2rem;
-    background: linear-gradient(135deg, rgba(255, 64, 198, 0.2), rgba(217, 29, 160, 0.14));
-    border: 1px solid rgba(217, 29, 160, 0.24);
+    background: linear-gradient(135deg, rgba(219, 214, 210, 0.945), rgba(240, 203, 179, 0.699));
+    border: 1px solid rgba(243, 208, 185, 0.699);
     margin-bottom: 0.7rem;
 }
 
@@ -534,10 +534,7 @@ a {
     position: relative;
     overflow: hidden;
     background:
-        radial-gradient(circle at 12% 25%, rgba(255, 64, 198, 0.2), transparent 38%),
-        radial-gradient(circle at 88% 70%, rgba(217, 29, 160, 0.12), transparent 42%),
-        linear-gradient(135deg, rgba(255, 64, 198, 0.12), rgba(255, 255, 255, 0.75)),
-        var(--gris-suave);
+        linear-gradient(135deg, #f7f3eb 0%, #e5c7a0 60%, #d6c09a 100%);
 }
 
 .cta-box {
@@ -556,9 +553,9 @@ a {
 .cta-kicker {
     display: inline-block;
     margin-bottom: 0.65rem;
-    background: #ffe6f8;
-    color: #8d1b66;
-    border: 1px solid rgba(217, 29, 160, 0.22);
+    background: #d8b26d;
+    color: #e6c280;
+    border: 1px solid rgba(236, 200, 122, 0.678);
     border-radius: 999px;
     padding: 0.26rem 0.72rem;
     font-size: 0.82rem;
@@ -588,9 +585,9 @@ a {
 .cta-points span {
     display: inline-flex;
     align-items: center;
-    background: #f7edf9;
-    color: #5c2b77;
-    border: 1px solid #e9d4f0;
+    background: #e6c280;
+    color: #241902;
+    border: 1px solid rgb(211, 187, 103);
     border-radius: 999px;
     padding: 0.3rem 0.68rem;
     font-size: 0.84rem;
